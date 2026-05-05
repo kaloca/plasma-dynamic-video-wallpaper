@@ -6,7 +6,7 @@ RowLayout {
     id: root
     readonly property string version: "0.1.0"
     readonly property string githubUrl: "https://github.com/kaloca/plasma-dynamic-video-wallpaper"
-    readonly property string kdeStoreUrl: "https://store.kde.org"
+    readonly property string kdeStoreUrl: "https://store.kde.org/p/2358230/"
 
     Label {
         text: root.version
