@@ -1,0 +1,8 @@
+build/
+
+# package
+*.zip
+
+playground
+*.mo
+*.tar.gz
